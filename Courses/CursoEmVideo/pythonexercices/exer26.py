@@ -1,0 +1,5 @@
+n = str(input('digite seu nome completo:')).strip()
+nc = n.split()
+print('é um prazer te conhecer {}!'.format(n))
+print('seu primeiro nome é {}'.format(nc[0]))
+print('seu último nome é {}'.format(nc[-1]))

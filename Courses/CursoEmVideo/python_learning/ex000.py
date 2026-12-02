@@ -1,0 +1,8 @@
+c = input('digite qualquer coisa:')
+print('o tipo primitivo é:' , type(c))
+print('essa coisa é um número?' , c.isnumeric())
+print('essa coisa é letra' , c.isalpha())
+print('essa coisa é espaço?' , c.isspace())
+print('essa coisa é letra maiúscula?' , c.isupper())
+print('essa coisa é letra minúscula?' , c.islower())
+print('está capitalizada?' , c.istitle())
